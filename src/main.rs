@@ -83,3 +83,16 @@ fn main() {
     }
 }
 
+
+//How to run it
+
+//1. Create a new project in your terminal:bash
+
+//cargo new cyber_haiku
+//cd cyber_haiku
+
+//Use code with caution.
+//2. Replace the contents of src/main.rs with the code above.
+//3. Run it:bash
+
+//cargo run
